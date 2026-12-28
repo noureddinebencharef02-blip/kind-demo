@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nour-web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nour-web
+  template:
+    metadata:
+      labels:
+        app: nour-web
+    spec:
+      containers:
+        - name: web
+          image: nour-web:v1
+          imagePullPolicy: IfNotPresent # use the image loaded into kind
+          ports:
+            - containerPort: 80

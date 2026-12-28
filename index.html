@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nour.ops.tech</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 32px;
+    background: #10243e; color: #f4f1e8;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { width: 100%; max-width: 760px; }
+  .handle { font-size: 22px; font-weight: 600; color: #ffc145; }
+  h1 { font-size: clamp(44px, 9vw, 84px); line-height: 1.02; letter-spacing: -.03em; margin: 16px 0 40px; }
+  ol { list-style: none; padding: 0; border-left: 4px solid #ffc145; }
+  li { position: relative; padding: 10px 0 10px 28px; font-size: 24px; }
+  li::before {
+    content: ""; position: absolute; left: -11px; top: 19px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: #10243e; border: 4px solid #ffc145;
+  }
+  li:last-child::before { background: #ffc145; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85em; color: #a9c7ee; }
+</style>
+</head>
+<body>
+<main>
+  <p class="handle">@nour.ops.tech</p>
+  <h1>Hello from Kubernetes!</h1>
+  <ol>
+    <li>Browser <code>localhost:30080</code></li>
+    <li>NodePort <code>30080</code></li>
+    <li>Service <code>nour-web:80</code></li>
+    <li>Pod <code>nginx</code></li>
+  </ol>
+</main>
+</body>
+</html>
